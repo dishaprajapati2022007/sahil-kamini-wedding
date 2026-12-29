@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wedding Invitation | Sahil with Kamini</title>
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%235c1618'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-size='28' fill='%23f0d29b' font-family='serif'%3ES%26K%3C/text%3E%3C/svg%3E"
+  />
+  <meta
+    name="description"
+    content="You are cordially invited to celebrate the wedding of Sahil and Kamini on 29.01.2027."
+  />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Font Awesome Icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="locked">
+  <!-- =========================================================
+       1. SPLASH / COVER INVITATION OVERLAY
+  ========================================================== -->
+  <div
+    id="splash-overlay"
+    class="splash-overlay"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Wedding Invitation Cover"
+  >
+    <div class="splash-card">
+      <img
+        src="images/frontPage-image.jpg"
+        alt="सामी — Sahil with Kamini wedding invitation card, 29.01.2027"
+        class="splash-image"
+      />
+      <button
+        type="button"
+        id="open-invitation-btn"
+        class="btn-open-transparent"
+        aria-label="Open Invitation"
+      >
+        <span class="sr-only">Open Invitation</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Fixed Botanical Floral Backdrop (visible behind middle sections) -->
+  <div class="fixed-bg" aria-hidden="true"></div>
+
+  <!-- =========================================================
+       MAIN WEBSITE CONTENT
+  ========================================================== -->
+  <main id="main-content" class="main-content" aria-hidden="true">
+    <!-- 2. HERO BANNER -->
+    <header id="hero" class="hero">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="hero-kicker">The Wedding Of</p>
+        <h1 class="hero-title">Sahil <span class="hero-with">with</span> Kamini</h1>
+        <p class="hero-date">29.01.2027</p>
+      </div>
+      <a
+        href="#couple-section"
+        class="scroll-down"
+        aria-label="Scroll to Groom and Bride section"
+      >
+        <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+      </a>
+    </header>
+
+    <!-- 3. GROOM & BRIDE SECTION -->
+    <section id="couple-section" class="section couple-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title">Groom &amp; Bride</h2>
+          <div class="gold-divider" aria-hidden="true"></div>
+          <p class="section-subtitle">Two hearts, one timeless journey</p>
+        </div>
+
+        <div class="couple-stack">
+          <!-- Groom Card -->
+          <article class="couple-card reveal">
+            <div class="portrait-frame" data-photo-slot="groom">
+              <div class="photo-placeholder">
+                <i class="fa-solid fa-user-tie" aria-hidden="true"></i>
+                <span class="placeholder-label">Sahil's Photo</span>
+                <span class="placeholder-hint">Set in script.js</span>
+              </div>
+            </div>
+            <div class="couple-info">
+              <h3 class="person-name">Sahil</h3>
+              <p class="role-label">The Groom</p>
+              <!-- EDIT: Replace with Sahil's parents' names -->
+              <p class="parentage">S/o . Varshaben &amp; Kanubhai Joitaram Prajapati</p>
+              <p class="person-bio">
+                Ready to build a future filled with love, laughter, and endless shared
+                dreams with Kamini. I warmly invite you to bless our new beginning and
+                join in making our wedding day truly unforgettable.
+              </p>
+            </div>
+          </article>
+
+          <!-- Pulsing Heart Divider -->
+          <div class="heart-divider reveal" aria-hidden="true">
+            <i class="fa-solid fa-heart heart-icon"></i>
+          </div>
+
+          <!-- Bride Card -->
+          <article class="couple-card reveal">
+            <div class="portrait-frame" data-photo-slot="bride">
+              <div class="photo-placeholder">
+                <i class="fa-solid fa-spa" aria-hidden="true"></i>
+                <span class="placeholder-label">Kamini's Photo</span>
+                <span class="placeholder-hint">Set in script.js</span>
+              </div>
+            </div>
+            <div class="couple-info">
+              <h3 class="person-name">Kamini</h3>
+              <p class="role-label">The Bride</p>
+              <!-- EDIT: Replace with Kamini's parents' names -->
+              <p class="parentage">D/o . Bhagvatiben &amp; Amaratbhai Sankerbhai Prajapati</p>
+              <p class="person-bio">
+                As I step into this beautiful new chapter, I am ready to weave a
+                lifetime of love, joy, and cherished memories with Sahil. With a heart
+                full of gratitude, I look forward to celebrating the beginning of our
+                forever surrounded by the people who mean the most.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. COUNTDOWN & QUOTE SECTION -->
+    <section id="countdown-section" class="section countdown-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title">Counting Down</h2>
+          <div class="gold-divider" aria-hidden="true"></div>
+          <p class="section-subtitle">Until we say forever on 29.01.2027</p>
+        </div>
+
+        <div class="countdown-grid reveal" aria-live="polite">
+          <div class="timer-box">
+            <span id="days" class="timer-number">00</span>
+            <span class="timer-label">Days</span>
+          </div>
+          <div class="timer-box">
+            <span id="hours" class="timer-number">00</span>
+            <span class="timer-label">Hours</span>
+          </div>
+          <div class="timer-box">
+            <span id="minutes" class="timer-number">00</span>
+            <span class="timer-label">Mins</span>
+          </div>
+          <div class="timer-box">
+            <span id="seconds" class="timer-number">00</span>
+            <span class="timer-label">Secs</span>
+          </div>
+        </div>
+
+        <p id="countdown-message" class="countdown-message" hidden></p>
+
+        <div class="quote-block reveal">
+          <div class="countdown-portrait" data-photo-slot="countdown">
+            <div class="photo-placeholder photo-placeholder-round">
+              <i class="fa-solid fa-heart" aria-hidden="true"></i>
+              <span class="placeholder-label">Couple Photo</span>
+            </div>
+          </div>
+          <blockquote class="love-quote">
+            Love is not about how many days, months, or years you have been<br>
+            together. It's about how much you love each other every single day.</br>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. WEDDING EVENTS SECTION -->
+    <section id="events-section" class="section events-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title">Wedding Events</h2>
+          <div class="gold-divider" aria-hidden="true"></div>
+          <p class="section-subtitle">
+            Please join us for our wedding celebration ceremonies
+          </p>
+        </div>
+
+        <div class="events-grid">
+          <!-- Event 1: Mandva Ropan -->
+          <article class="event-card reveal">
+            <div class="event-icon-wrap">
+              <img
+                src="images/mandva_ropan.jpg"
+                alt="Mandva Ropan ceremony illustration"
+                class="event-icon"
+              />
+            </div>
+            <h3 class="event-title">Mandva Ropan</h3>
+            <div class="event-details">
+              <p class="event-row">
+                <i class="fa-regular fa-calendar" aria-hidden="true"></i>
+                <strong>Date:</strong> 27-01-2027
+              </p>
+              <p class="event-row">
+                <i class="fa-regular fa-clock" aria-hidden="true"></i>
+                <strong>Time:</strong> 09:00 AM onwards
+              </p>
+              <!-- EDIT: Replace with your venue name -->
+              <p class="event-row">
+                <i class="fa-regular fa-building" aria-hidden="true"></i>
+                <strong>Venue:</strong> [Venue Name]
+              </p>
+              <p class="event-row">
+                <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                <strong>Address:</strong> Kamalpur(vad.), Mahesana, Gujarat
+              </p>
+            </div>
+          </article>
+
+          <!-- Event 2: Haldi -->
+          <article class="event-card reveal">
+            <div class="event-icon-wrap">
+              <img
+                src="images/haldi.jpg"
+                alt="Haldi ceremony illustration"
+                class="event-icon"
+              />
+            </div>
+            <h3 class="event-title">Haldi</h3>
+            <div class="event-details">
+              <p class="event-row">
+                <i class="fa-regular fa-calendar" aria-hidden="true"></i>
+                <strong>Date:</strong> 28-01-2027
+              </p>
+              <p class="event-row">
+                <i class="fa-regular fa-clock" aria-hidden="true"></i>
+                <strong>Time:</strong> 03:00 PM onwards
+              </p>
+              <!-- EDIT: Replace with your venue name -->
+              <p class="event-row">
+                <i class="fa-regular fa-building" aria-hidden="true"></i>
+                <strong>Venue:</strong> [Venue Name]
+              </p>
+              <p class="event-row">
+                <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                <strong>Address:</strong> Kamalpur(vad.), Mahesana, Gujarat
+              </p>
+            </div>
+          </article>
+
+          <!-- Event 3: Hastmelap -->
+          <article class="event-card reveal">
+            <div class="event-icon-wrap">
+              <img
+                src="images/hastmelap.jpg"
+                alt="Hastmelap ceremony illustration"
+                class="event-icon"
+              />
+            </div>
+            <h3 class="event-title">Hastmelap</h3>
+            <div class="event-details">
+              <p class="event-row">
+                <i class="fa-regular fa-calendar" aria-hidden="true"></i>
+                <strong>Date:</strong> 29-01-2027
+              </p>
+              <p class="event-row">
+                <i class="fa-regular fa-clock" aria-hidden="true"></i>
+                <strong>Time:</strong> 09:30 AM onwards
+              </p>
+              <!-- EDIT: Replace with your venue name -->
+              <p class="event-row">
+                <i class="fa-regular fa-building" aria-hidden="true"></i>
+                <strong>Venue:</strong> [Venue Name]
+              </p>
+              <p class="event-row">
+                <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                <strong>Address:</strong> Mudana, Sidhpur, Gujarat
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. PHOTO GALLERY SECTION -->
+    <section id="gallery-section" class="section gallery-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title">Our Happy Moments</h2>
+          <div class="gold-divider" aria-hidden="true"></div>
+          <p class="section-subtitle">Capturing the joy of our love story</p>
+        </div>
+
+        <div class="gallery-grid" id="gallery-grid">
+          <button type="button" class="gallery-item reveal" data-gallery-index="0" aria-label="View photo 1">
+            <div class="gallery-slot" data-gallery-slot="0">
+              <div class="photo-placeholder photo-placeholder-gallery">
+                <i class="fa-regular fa-image" aria-hidden="true"></i>
+                <span class="placeholder-label">Photo 1</span>
+                <span class="placeholder-hint">gallery_image1.jpg</span>
+              </div>
+            </div>
+            <div class="gallery-overlay" aria-hidden="true">
+              <i class="fa-solid fa-magnifying-glass-plus"></i>
+            </div>
+          </button>
+
+          <button type="button" class="gallery-item reveal" data-gallery-index="1" aria-label="View photo 2">
+            <div class="gallery-slot" data-gallery-slot="1">
+              <div class="photo-placeholder photo-placeholder-gallery">
+                <i class="fa-regular fa-image" aria-hidden="true"></i>
+                <span class="placeholder-label">Photo 2</span>
+                <span class="placeholder-hint">gallery_image2.jpg</span>
+              </div>
+            </div>
+            <div class="gallery-overlay" aria-hidden="true">
+              <i class="fa-solid fa-magnifying-glass-plus"></i>
+            </div>
+          </button>
+
+          <button type="button" class="gallery-item reveal" data-gallery-index="2" aria-label="View photo 3">
+            <div class="gallery-slot" data-gallery-slot="2">
+              <div class="photo-placeholder photo-placeholder-gallery">
+                <i class="fa-regular fa-image" aria-hidden="true"></i>
+                <span class="placeholder-label">Photo 3</span>
+                <span class="placeholder-hint">gallery_image3.jpg</span>
+              </div>
+            </div>
+            <div class="gallery-overlay" aria-hidden="true">
+              <i class="fa-solid fa-magnifying-glass-plus"></i>
+            </div>
+          </button>
+
+          <button type="button" class="gallery-item reveal" data-gallery-index="3" aria-label="View photo 4">
+            <div class="gallery-slot" data-gallery-slot="3">
+              <div class="photo-placeholder photo-placeholder-gallery">
+                <i class="fa-regular fa-image" aria-hidden="true"></i>
+                <span class="placeholder-label">Photo 4</span>
+                <span class="placeholder-hint">gallery_image4.jpg</span>
+              </div>
+            </div>
+            <div class="gallery-overlay" aria-hidden="true">
+              <i class="fa-solid fa-magnifying-glass-plus"></i>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. FOOTER -->
+    <footer class="footer">
+      <div class="container">
+        <p class="footer-names">Sahil with Kamini</p>
+        <p class="footer-message">
+          We look forward to celebrating our love story with you!
+        </p>
+        <div class="footer-divider" aria-hidden="true"></div>
+        <p class="footer-copy">
+          &copy; 2027 Sahil and Kamini’s Wedding. All Rights Reserved.<br> BY @dishaprajapati
+        </p>
+        <button
+          type="button"
+          id="reopen-cover-btn"
+          class="footer-cover-btn"
+          aria-label="View invitation cover card"
+        >
+          <i class="fa-solid fa-envelope-open-text" aria-hidden="true"></i>
+          View Cover Card
+        </button>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Lightbox Modal -->
+  <div
+    id="lightbox"
+    class="lightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Photo lightbox"
+    aria-hidden="true"
+  >
+    <button
+      type="button"
+      id="lightbox-close"
+      class="lightbox-close"
+      aria-label="Close lightbox"
+    >
+      <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+    </button>
+    <button
+      type="button"
+      id="lightbox-prev"
+      class="lightbox-nav lightbox-prev"
+      aria-label="Previous photo"
+    >
+      <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+    </button>
+    <div class="lightbox-body">
+      <img id="lightbox-img" src="" alt="" class="lightbox-img" />
+      <p id="lightbox-caption" class="lightbox-caption"></p>
+    </div>
+    <button
+      type="button"
+      id="lightbox-next"
+      class="lightbox-nav lightbox-next"
+      aria-label="Next photo"
+    >
+      <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+    </button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
