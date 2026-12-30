@@ -949,6 +949,52 @@ a {
 }
 
 /* =========================================================
+   FLOATING BACKGROUND MUSIC TOGGLE
+   ========================================================= */
+.music-toggle {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 950;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(184, 144, 86, 0.7);
+  background: rgba(92, 22, 24, 0.88);
+  backdrop-filter: blur(8px);
+  color: #f4e2c1;
+  font-size: 0.95rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 22px rgba(45, 41, 38, 0.25);
+  cursor: pointer;
+  transition: transform 0.25s ease, background-color 0.25s ease, opacity 0.3s ease;
+}
+
+.music-toggle[hidden] {
+  display: none;
+}
+
+.music-toggle:hover {
+  background: var(--forest);
+  transform: scale(1.06);
+}
+
+.music-toggle.is-playing i {
+  animation: musicSpin 4s linear infinite;
+}
+
+@keyframes musicSpin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* =========================================================
    RESPONSIVE BREAKPOINTS
    ========================================================= */
 @media (max-width: 992px) {

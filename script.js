@@ -6,6 +6,11 @@ const WEDDING_CONFIG = {
   // Wedding ceremony date/time (IST +05:30)
   weddingDate: "2027-01-29T09:30:00+05:30",
 
+  // Background wedding song (place your MP3 inside d:/marrige/music/)
+  // Example: musicUrl: "music/song.mp3"
+  musicUrl: "music/wedding-melody.mp3",
+  musicVolume: 0.5,
+
   // Replace "" with your image path after placing files in d:/marrige/images/
   // Example: groom: "images/groom.jpg"
   photos: {
@@ -45,12 +50,73 @@ const WEDDING_CONFIG = {
   const openBtn = document.getElementById("open-invitation-btn");
   const reopenBtn = document.getElementById("reopen-cover-btn");
   const mainContent = document.getElementById("main-content");
+  const bgMusic = document.getElementById("bg-music");
+  const musicToggle = document.getElementById("music-toggle");
+
+  let isMusicConfigured = false;
+  let wasPlayingBeforeHide = false;
+
+  if (WEDDING_CONFIG.musicUrl && bgMusic && musicToggle) {
+    bgMusic.src = WEDDING_CONFIG.musicUrl;
+    bgMusic.volume = Math.min(1, Math.max(0, WEDDING_CONFIG.musicVolume ?? 0.45));
+    musicToggle.hidden = false;
+    isMusicConfigured = true;
+  }
+
+  function setMusicUI(playing) {
+    if (!musicToggle) return;
+    musicToggle.classList.toggle("is-playing", playing);
+    musicToggle.setAttribute("aria-pressed", String(playing));
+    musicToggle.setAttribute(
+      "aria-label",
+      playing ? "Pause background music" : "Play background music"
+    );
+    const icon = musicToggle.querySelector("i");
+    if (icon) {
+      icon.className = playing ? "fa-solid fa-music" : "fa-solid fa-volume-xmark";
+    }
+  }
+
+  function playMusic() {
+    if (!isMusicConfigured) return;
+    bgMusic
+      .play()
+      .then(() => setMusicUI(true))
+      .catch(() => setMusicUI(false));
+  }
+
+  function pauseMusic() {
+    if (!isMusicConfigured) return;
+    bgMusic.pause();
+    setMusicUI(false);
+  }
+
+  if (musicToggle) {
+    musicToggle.addEventListener("click", () => {
+      if (bgMusic.paused) {
+        playMusic();
+      } else {
+        pauseMusic();
+      }
+    });
+  }
+
+  document.addEventListener("visibilitychange", () => {
+    if (!isMusicConfigured) return;
+    if (document.hidden) {
+      wasPlayingBeforeHide = !bgMusic.paused;
+      if (wasPlayingBeforeHide) bgMusic.pause();
+    } else if (wasPlayingBeforeHide) {
+      playMusic();
+    }
+  });
 
   function openInvitation() {
     splash.classList.add("is-hidden");
     document.body.classList.remove("locked");
     mainContent.setAttribute("aria-hidden", "false");
     reopenBtn.classList.add("is-visible");
+    playMusic();
   }
 
   function showCover() {
