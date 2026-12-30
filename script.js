@@ -8,8 +8,8 @@ const WEDDING_CONFIG = {
 
   // Background wedding song (place your MP3 inside d:/marrige/music/)
   // Example: musicUrl: "music/song.mp3"
-  musicUrl: "music/wedding-melody.mp3",
-  musicVolume: 0.5,
+  musicUrl: "music/wedding-song.mp3",
+  musicVolume: 0.65,
 
   // Replace "" with your image path after placing files in d:/marrige/images/
   // Example: groom: "images/groom.jpg"
